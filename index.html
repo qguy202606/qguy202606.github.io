@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>qguy202606 - Sites</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", sans-serif;
+      background: linear-gradient(135deg, #e0f7fa 0%, #e8f5e9 100%);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      color: #1a1a1a;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      margin-bottom: 2rem;
+      color: #1b5e20;
+      letter-spacing: 0.02em;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      width: 100%;
+      max-width: 1100px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 1.75rem;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+    }
+
+    .card.coming-soon {
+      opacity: 0.8;
+    }
+
+    .card.coming-soon:hover {
+      transform: none;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+    }
+
+    .card h2 {
+      font-size: 1.25rem;
+      color: #2e7d32;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #555;
+      line-height: 1.5;
+    }
+
+    .card .url {
+      margin-top: auto;
+      font-size: 0.8rem;
+      color: #888;
+      word-break: break-all;
+    }
+
+    .badge {
+      display: inline-block;
+      margin-top: 0.6rem;
+      font-size: 0.75rem;
+      padding: 0.2rem 0.6rem;
+border-radius: 999px;
+      background: #e0e0e0;
+      color: #666;
+      width: fit-content;
+    }
+
+    footer {
+      margin-top: 3rem;
+      font-size: 0.8rem;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <h1>My Sites</h1>
+  <div class="grid">
+    <a class="card" href="https://qguy202606.github.io/gingey-land/games.html">
+      <h2>Gingey Land</h2>
+      <p>前往 Gingey Land 的遊戲站。</p>
+      <span class="url">qguy202606.github.io/gingey-land/games.html</span>
+    </a>
+
+    <a class="card" href="https://qguy202606.github.io/recyclebin-website/index.html">
+      <h2>RecycleBin Website</h2>
+      <p>探索回收指南、站點與活動，讓回收更簡單。</p>
+      <span class="url">qguy202606.github.io/recyclebin-website</span>
+    </a>
+
+    <a class="card" href="https://qguy202606.github.io/QLand/index.html">
+      <h2>QLand</h2>
+      <p>Free browser games — Guess Number, Rock Paper Scissors, Tic-Tac-Toe.</p>
+      <span class="url">qguy202606.github.io/QLand</span>
+    </a>
+
+    <a class="card" href="https://www.facebook.com/profile.php?id=61590490389129">
+      <h2>HomeBite</h2>
+      <p>前往 HomeBite Facebook 專頁。</p>
+      <span class="url">facebook.com/profile.php?id=61590490389129</span>
+    </a>
+  </div>
+
+  <footer>© 2026 qguy202606</footer>
+</body>
+</html>
